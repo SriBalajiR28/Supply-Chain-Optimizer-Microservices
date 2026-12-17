@@ -1,0 +1,29 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: inventory-service
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/supply_chain_db}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+    registry-fetch-interval-seconds: 5
+  instance:
+    prefer-ip-address: true
+    lease-renewal-interval-in-seconds: 10
+
+jwt:
+  secret: ${JWT_SECRET:SupplyChainOptimizerSuperSecretKey2026ForJwtSigningAndValidationAcrossSpringAndNode!}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

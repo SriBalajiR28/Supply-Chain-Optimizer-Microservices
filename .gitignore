@@ -1,0 +1,24 @@
+# Environment files (keep API keys & secrets private)
+.env
+*.env
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# Java / Maven / Eclipse
+target/
+.classpath
+.project
+.settings/
+
+# Eclipse Workspace & Practice Folder
+.metadata/
+LeetCode/
+bin/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
